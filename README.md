@@ -1,6 +1,6 @@
-# NBA Rookie of the Year Prediction Model (2025--26)
+# NBA Rookie of the Year Prediction Model (2025-26 season)
 
-A data-driven exploration of the 2025--26 NBA Rookie of the Year race,
+A data-driven exploration of the 2025-26 NBA Rookie of the Year race,
 combining historical rookie performance profiles with current-season
 statistics and Google Trends interest.
 
@@ -80,9 +80,11 @@ of public attention.
 
 The final model blends the on-court and social components:
 
-\[ `\text{Final Score}`{=tex} = (0.80
-`\times `{=tex}`\text{On-Court Score}`{=tex}) + (0.20
-`\times `{=tex}`\text{Social Score}`{=tex}) \]
+$$
+{Final Score} =
+(0.80 \times {On-Court Score}) +
+(0.20 \times {Social Score})
+$$
 
 The 80% / 20% weighting prioritizes statistical performance while
 accounting for public interest. The resulting scores are used to compare
@@ -90,30 +92,15 @@ and rank players within the analyzed rookie class.
 
 ## Project Files
 
-  ------------------------------------------------------------------------
-  File                                 Description
-  ------------------------------------ -----------------------------------
-  `ROTY_Profile_Blueprint.csv`         Historical rookie-season reference
-                                       profile built from six ROTY
-                                       winners.
-
-  `rookie_stats_2025_26.csv`           Current-season rookie statistics
-                                       collected for the 2025--26 season.
-
-  `social_trends.csv`                  Google Trends metrics, including
-                                       average interest and momentum.
-
-  `roty_model_scores.csv`              Player-level model scores and
-                                       similarity results.
-
-  `predictions.csv`                    Final prediction output.
-
-  `ROTY_Data_Modeling_Overview.pdf`    Written overview of the modeling
-                                       approach.
-
-  `ROTY_Data_Modeling_Overview.pptx`   Presentation summarizing the
-                                       project.
-  ------------------------------------------------------------------------
+| File | Description |
+|---|---|
+| `ROTY_Profile_Blueprint.csv` | Historical rookie-season reference profile built from six ROTY winners. |
+| `rookie_stats_2025_26.csv` | Current-season rookie statistics collected for the 2025–26 season. |
+| `social_trends.csv` | Google Trends metrics, including average interest and momentum. |
+| `roty_model_scores.csv` | Player-level model scores and similarity results. |
+| `predictions.csv` | Final prediction output. |
+| `ROTY_Data_Modeling_Overview.pdf` | Written overview of the modeling approach. |
+| `ROTY_Data_Modeling_Overview.pptx` | Presentation summarizing the project. |
 
 ## Tools & Technologies
 
