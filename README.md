@@ -82,7 +82,7 @@ The final model blends the on-court and social components:
 
 $$
 {Final Score} =
-(0.80 \times {On-Court Score}) +
+(0.80 \times {OnCourt Score}) +
 (0.20 \times {Social Score})
 $$
 
